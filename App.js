@@ -36,8 +36,6 @@ import LogoLoader from './src/components/LogoLoader';
 import LoginScreen from './src/screens/onboarding/LoginScreen';
 
 // Provider Auth
-// chat
-import ChatScreen from './src/screens/chat/ChatScreen';
 import ChatScreen from './src/screens/chat/ChatScreen';
 
 // Admin not needed
